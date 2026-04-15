@@ -1,5 +1,5 @@
-## Jeremy Wong                                                                                                                      
-         "PhD researcher in human motor control, now working on Computer vision for Human Movement Analyais, GPU-parallel simulations for humans and robotics" -->                                       
+## Jeremy Wong
+PhD researcher in human motor control, now working on Computer vision for Human Movement Analyais, GPU-parallel simulations for humans and robotics            
   ### Interests
                                                                                                                                     
   - Legged locomotion and underactuated control
